@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Learn Programming Languages</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f5f7fb;
+            color: #222;
+            min-height: 100vh;
+        }
+
+        header {
+            background: #1e293b;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin-bottom: 15px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 12px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #38bdf8;
+        }
+
+        hr {
+            border: none;
+            height: 2px;
+            background: #38bdf8;
+        }
+
+        .welcome {
+            text-align: center;
+            padding: 45px 20px 25px;
+        }
+
+        .welcome h2 {
+            font-size: 32px;
+            margin-bottom: 15px;
+        }
+
+        .welcome p {
+            font-size: 18px;
+            color: #555;
+        }
+
+        .about {
+            text-align: center;
+            padding: 20px;
+        }
+
+        .about h3 {
+            font-size: 24px;
+            margin-bottom: 10px;
+        }
+
+        .about p {
+            line-height: 1.6;
+            color: #555;
+        }
+
+        .languages {
+            text-align: center;
+            padding: 35px 20px;
+        }
+
+        .languages h2 {
+            margin-bottom: 25px;
+            font-size: 28px;
+        }
+
+        .cards {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background: white;
+            width: 280px;
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+        }
+
+        .card img {
+            width: 100px;
+            height: 100px;
+            object-fit: contain;
+        }
+
+        .card h3 {
+            margin: 15px 0 10px;
+            font-size: 22px;
+        }
+
+        .card p {
+            line-height: 1.5;
+            margin-bottom: 20px;
+            color: #555;
+        }
+
+        .card a {
+            display: inline-block;
+            background: #1e293b;
+            color: white;
+            padding: 10px 18px;
+            border-radius: 8px;
+            text-decoration: none;
+        }
+
+        .card a:hover {
+            background: #38bdf8;
+        }
+
+        footer {
+            margin-top: 40px;
+            background: #1e293b;
+            color: white;
+            padding: 15px;
+            text-align: center;
+        }
+        .hero {
+    background: linear-gradient(135deg, #1e293b, #334155);
+    color: white;
+    text-align: center;
+    padding: 70px 20px;
+}
+
+.hero-content {
+    max-width: 750px;
+    margin: auto;
+}
+
+.hero h2 {
+    font-size: 38px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 18px;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+.start-btn {
+    display: inline-block;
+    background: #38bdf8;
+    color: #0f172a;
+    padding: 12px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.start-btn:hover {
+    background: white;
+}
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Learn Programming Languages</h1>
+
+        <nav>
+            <a href="home.html">Home</a>
+            <a href="c-language.html">C-Language</a>
+            <a href="html-language.html">HTML-Language</a>
+            <a href="java.html">Java-Language</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <hr>
+
+    <section class="hero">
+
+    <div class="hero-content">
+
+        <h2>Learn Programming & Build Your Future 🚀</h2>
+
+        <p>
+            Start your coding journey with C, HTML and Java.
+            Learn the basics, improve your skills and become a better programmer.
+        </p>
+
+        <a href="#languages" class="start-btn">Start Learning</a>
+
+    </div>
+
+</section>
+
+
+    <section class="about">
+
+        <h3>What is Programming?</h3>
+
+        <p>
+            Programming languages are the tools we use to tell computers what to do.
+            <br>
+            Each language has its own syntax, style, and purpose.
+        </p>
+
+    </section>
+
+
+    <section class="languages" id="languages">
+
+        <h2>Languages You Can Learn</h2>
+
+        <div class="cards">
+
+            <!-- C Card -->
+
+            <div class="card">
+
+                <img src="c.jpg" alt="C Language">
+
+                <h3>C Language</h3>
+
+                <p>
+                    Learn the fundamentals of programming and problem solving.
+                </p>
+
+                <a href="c-language.html">Learn More</a>
+
+            </div>
+
+
+            <!-- HTML Card -->
+
+            <div class="card">
+
+                <img src="html.jpg" alt="HTML">
+
+                <h3>HTML</h3>
+
+                <p>
+                    Learn how to create and structure beautiful web pages.
+                </p>
+
+                <a href="html-language.html">Learn More</a>
+
+            </div>
+
+
+            <!-- Java Card -->
+
+            <div class="card">
+
+                <img src="java.jpg" alt="Java">
+
+                <h3>Java</h3>
+
+                <p>
+                    Learn object-oriented programming with Java.
+                </p>
+
+                <a href="java.html">Learn More</a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <hr>
+
+    <footer>
+
+        <b>© 2025 Learn Programming | Designed by You</b>
+
+    </footer>
+
+</body>
+
+</html>
